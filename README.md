@@ -1,6 +1,6 @@
 # Claude Code memory file templates for Unreal Engine
 
-Two starter files that give Claude Code a memory for your Unreal project. They go with the video "[Video title]" ([video link to come]).
+Two starter files that give Claude Code a memory for your Unreal project.
 
 Claude Code forgets everything between sessions. These files fix that:
 
