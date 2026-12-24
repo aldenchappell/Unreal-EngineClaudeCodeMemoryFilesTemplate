@@ -1,7 +1,7 @@
 # [YourProjectName]
 
 Unreal Engine 5.9 game project. C++ for core systems, Blueprints for fast tweaking.
-Claude Code talks to the editor through Epic's Unreal MCP server (http://127.0.0.1:8000/mcp, set up in .mcp.json).
+Claude Code talks to the editor through Epic's Unreal MCP server (the address and port are in .mcp.json).
 
 ## How we work
 - Git is the undo. I commit before every prompt that changes the project. If you're about to make a big change and there are uncommitted changes, stop and tell me first.
