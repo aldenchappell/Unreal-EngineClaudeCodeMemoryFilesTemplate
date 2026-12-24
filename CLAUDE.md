@@ -19,8 +19,39 @@ Claude Code talks to the editor through Epic's Unreal MCP server (http://127.0.0
 - Don't push to GitHub unless I ask.
 
 ## Naming
-- Follow Epic's conventions: BP_ Blueprints, SM_ static meshes, M_ materials, MI_ material instances, T_ textures.
-- C++ classes use Unreal prefixes (A for actors, U for objects and components, F for structs).
+Pattern: Prefix_BaseName_Descriptor_Variant, in English. Two-digit numbers for variants. Examples: SM_Pipe_Short, SM_Pipe_01, T_Pipe_Long_N.
+
+**Blueprints**
+- BP_ Blueprint class (BP_Door)
+- BPI_ Blueprint Interface
+- AC_ Actor Component
+- Widget_ UMG widget
+- E enum, no underscore (EWeaponType)
+- F_ struct
+- DT_ Data Table
+- Name_AnimBP for Animation Blueprints (Player_AnimBP)
+
+**C++ (Epic's coding standard)**
+- A actors (AActor), U other UObjects and components, S Slate widgets
+- F structs and plain classes, E enums, I interfaces, T templates
+- b for booleans (bIsOpen)
+- PascalCase with no underscores. Functions that return a bool ask a question: IsOpen(), CanInteract().
+- File names drop the prefix: ADoor lives in Door.h and Door.cpp.
+
+**Meshes, materials and effects**
+- SM_ static mesh, SK_ skeletal mesh
+- M_ material, MI_ material instance, MF_ material function, MPC_ material parameter collection
+- NS_ Niagara system, Curve_ curves, CamShake_ camera shake
+
+**Textures: T_ plus an ending**
+- _D color, _N normal, _E emissive, _M mask, _R roughness, _MT metallic, _AO ambient occlusion
+
+**Animation and physics**
+- BS_ blend space, PHYS_ physics asset
+- As endings: _Montage, _SKEL skeleton, _PhysMat physics material
+
+**Audio**
+- S_ sound wave with a category (S_UI_Click), MSS_ MetaSound source, Att_ attenuation
 
 ## Building
 - Close the editor, then build the [YourProjectName]Editor target (Development Editor, Win64) from Visual Studio, then reopen.
