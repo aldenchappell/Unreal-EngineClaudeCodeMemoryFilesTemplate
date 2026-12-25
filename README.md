@@ -7,6 +7,8 @@ Claude Code forgets everything between sessions. These files fix that:
 - **CLAUDE.md**: the house rules. Claude Code loads it at the start of every session, so keep it short.
 - **SPEC.md**: what you're building right now. Update it whenever you start something new, so Claude stays on task.
 
+Following the setup video? **[PROMPTS.md](PROMPTS.md)** has every prompt from it, ready to copy.
+
 ## How to use them
 
 1. Download CLAUDE.md and SPEC.md (or copy their text).
